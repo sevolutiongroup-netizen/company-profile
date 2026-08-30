@@ -1,7 +1,6 @@
 <script setup>
 import { ref, onMounted } from 'vue'
 import { supabase } from '@/lib/supabase'
-import { Link } from 'vue-router'
 
 const featuredProducts = ref([])
 const latestArticles = ref([])
@@ -32,10 +31,10 @@ const formatDate = (date) => new Date(date).toLocaleDateString('id-ID', { day: '
             <span class="text-xl font-bold text-navy-900">Kingwie</span>
           </div>
           <div class="hidden md:flex space-x-8">
-            <Link to="/" class="text-slate-600 hover:text-navy-900 font-medium">Beranda</Link>
-            <Link to="/produk" class="text-slate-600 hover:text-navy-900 font-medium">Produk</Link>
-            <Link to="/berita" class="text-slate-600 hover:text-navy-900 font-medium">Berita</Link>
-            <Link to="/kontak" class="text-slate-600 hover:text-navy-900 font-medium">Kontak</Link>
+            <router-link to="/" class="text-slate-600 hover:text-navy-900 font-medium">Beranda</router-link>
+            <router-link to="/produk" class="text-slate-600 hover:text-navy-900 font-medium">Produk</router-link>
+            <router-link to="/berita" class="text-slate-600 hover:text-navy-900 font-medium">Berita</router-link>
+            <router-link to="/kontak" class="text-slate-600 hover:text-navy-900 font-medium">Kontak</router-link>
           </div>
           <div class="flex items-center space-x-4">
             <router-link to="/admin/login" class="bg-navy-900 hover:bg-navy-800 text-white px-4 py-2 rounded-lg font-medium">Admin</router-link>
