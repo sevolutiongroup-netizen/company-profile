@@ -22,3 +22,21 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local environments, dependencies and sensitive exports
+.env*
+node_modules/
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_ed25519
+credentials.json
+*.dump
+*.bak
+*.sql.gz
+*.sql
+.env
+!.env.example
